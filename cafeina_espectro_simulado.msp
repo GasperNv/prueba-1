@@ -1,0 +1,8 @@
+Name: Cafeina (espectro simulado)
+Formula: C8H10N4O2
+ExactMass: 194.0804
+Source_type: SIMULATED
+Comments: Espectro de masas EI SIMULADO para probar la importacion en Instrumental Chemistry Lab. No corresponde a una medicion experimental ni debe usarse para identificacion analitica.
+License: CC0-1.0
+Num Peaks: 10
+27 8; 42 12; 55 10; 67 14; 82 18; 109 22; 137 16; 165 25; 193 35; 194 100
